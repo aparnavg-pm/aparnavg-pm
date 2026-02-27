@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Aparna 👋
 
-<!--
-**aparnavg-pm/aparnavg-pm** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🚀 About Me
+Product Manager with backend engineering background.
+Interested in AI, data products, and scalable systems.
 
-Here are some ideas to get you started:
+## 🧠 What I Work On
+- Product strategy
+- PRDs & roadmaps
+- AI feature experimentation
+- Data-driven prioritization
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📂 Featured Work
+- AI Feature PRD (link)
+- Customer Research Summary (link)
+- Metrics Dashboard Plan (link)
+
+## 📫 Connect
+- LinkedIn: [(your link)](https://www.linkedin.com/in/aparnavg/)
